@@ -1,5 +1,40 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1016/j.bbrc.2026.154995
+  title: Mapping tip and stalk endothelial cell states in VEGF-stimulated sprout formation
+    by single-cell transcriptomics
+  authors:
+  - H.H. Pulkkinen
+  - "T. \xD6rd"
+  - "L. Kilpel\xE4inen"
+  - M. Beter
+  - "S. Yl\xE4-Herttuala"
+  - M.U. Kaikkonen
+  - J.P. Laakkonen
+  publisher: Biochemical and Biophysical Research Communications
+  date: '2027-01-01'
+  link: https://doi.org/hcv97h
+  orcid: 0000-0001-6294-0979
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1093/cvr/cvag226
+  title: Clinical, histological, and transcriptomic clustering capture distinct clinically
+    relevant aspects of carotid atherosclerosis
+  authors:
+  - Siting Wei
+  - Joost K R Hoekstra
+  - Sander W van der Laan
+  - Dominique P V de Kleijn
+  - Minna U Kaikkonen
+  - Hester M den Ruijter
+  - Gerard Pasterkamp
+  - Michal Mokry
+  publisher: Cardiovascular Research
+  date: '2026-11-20'
+  link: https://doi.org/hctprc
+  orcid: 0000-0001-6294-0979
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1093/eurheartj/ehag074
   title: Spatial mapping of stability in human atherosclerosis for the next generation
     of patient stratification
@@ -10,6 +45,26 @@
   publisher: European Heart Journal
   date: '2026-02-18'
   link: https://doi.org/hb2mqt
+  orcid: 0000-0001-6294-0979
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.64898/2026.05.15.725379
+  title: Cross-cohort optimal transport maps macrophage plasticity and routes to inflammation
+    and fibrosis in human atherosclerosis
+  authors:
+  - Sergio Vazquez Montes de Oca
+  - Ariadna Acedo Terrades
+  - "Jose F Carre\xF1o Martinez"
+  - Philipp Kirchner
+  - "Tiit \xD6rd"
+  - Minna U Kaikkonen
+  - Siting Wei
+  - Stefan Freigang
+  - Inti Zlobec
+  - "Mar\xEDa Rodr\xEDguez Mart\xEDnez"
+  publisher: openRxiv
+  date: '2026-05-19'
+  link: https://doi.org/hb5hgg
   orcid: 0000-0001-6294-0979
   plugin: orcid.py
   file: orcid.yaml
@@ -306,8 +361,8 @@
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.1093/cvr/cvae028
-  title: "Translatome profiling reveals <i>Itih4</i> as a novel smooth muscle cell\u2013\
-    specific gene in atherosclerosis"
+  title: "Translatome profiling reveals\n                    <i>Itih4</i>\n      \
+    \              as a novel smooth muscle cell\u2013specific gene in atherosclerosis"
   authors:
   - Aarthi Ravindran
   - Lari Holappa
@@ -505,8 +560,9 @@
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.1128/MCB.00594-20
-  title: Genomic Landscapes of Noncoding RNAs Regulating <i>VEGFA</i> and <i>VEGFC</i>
-    Expression in Endothelial Cells
+  title: "Genomic Landscapes of Noncoding RNAs Regulating\n                    <i>VEGFA</i>\n\
+    \                    and\n                    <i>VEGFC</i>\n                 \
+    \   Expression in Endothelial Cells"
   authors:
   - Isidore Mushimiyimana
   - Vanesa Tomas Bosch
@@ -1696,7 +1752,7 @@
   authors:
   - "Seppo Yl\xE4\u2010Herttuala"
   - Minna Kaikkonen
-  publisher: EMBO reports
+  publisher: The EMBO Reports
   date: '2014-01-15'
   link: https://doi.org/f2pz36
   orcid: 0000-0001-6294-0979
